@@ -3,7 +3,7 @@
 Python과 Pygame을 활용한 크리스마스트리 애니메이션 미니 프로젝트입니다.
 
 ## 실행 화면
-<img width="812" height="852" alt="스크린샷 2026-12-15 23 11 12" src="https://github.com/user-attachments/assets/62d7bf26-c68f-42c4-8856-337ef706f21b" />
+![트리 실행 화면](christmas-tree.gif)
 
 
 ## 개발 환경
